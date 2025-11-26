@@ -10,7 +10,7 @@ app.disable('x-powered-by');
 
 // CORS
 app.use(cors({
-  origin: "https://prueba-frontend-salvambiente.vercel.app",
+  origin: "https://salvambiente-front-nhupj0iv8.vercel.app",
   credentials: true
 }));
 
